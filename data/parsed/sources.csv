@@ -533,3 +533,14 @@ order_month,disco,file,sha256,bytes,pages,rows,unparsed_lines,extraction
 2026-11,KEDCO,Kano-Electricity-Distribution-Plc.-Monthly-Energy-Cap-November-2026.pdf,29b6a5835446a7ac6df672117bd565fa07bd10006b13ee51f9c31746e39e4398,252443,4,158,0,text
 2026-11,PHED,Port-Harcourt-Electricity-Distribution-Plc.-Monthly-Energy-Cap-November-2026.pdf,eb4f489f29169099383eb8d0e8891e66955b74983e5dc03b49632fe9b937eaf5,303181,6,236,0,text
 2026-11,YEDC,Yola-Electricity-Distribution-Plc.-Monthly-Energy-Cap-November-2026.pdf,2c6b64adc0678076efa97121d02278e9566442db6d266f3301946a91d4be4b23,246566,4,149,0,text
+2026-12,AEDC,AEDC-Monthly-Energy-Cap-December-2026.pdf,a296daa0e2bc4f481030811f1820dbaf55fce446f9e8dec33c7e4324913c93c8,481381,15,8,0,text
+2026-12,BEDC,BEDC-Monthly-Energy-Cap-December-2026.pdf,e5335782d4176aeaa0f406abbf7a216a651b8bd9037f099f33eeb7d26d5ba2cb,276098,6,0,0,none
+2026-12,EEDC,EEDC-Monthly-Energy-Cap-December-2026.pdf,241322707da432fe9eb5378f30fdaf8cedd44fc72d41edf9cf59694c355d989b,161648,1,0,0,none
+2026-12,EKEDC,EKEDP-Monthly-Energy-Cap-December-2026.pdf,ad91b1fdbf2963f1e7ac6258329cc195ddf81f67b2b975942e0867984717e744,159262,1,0,0,none
+2026-12,IBEDC,IBEDC-Monthly-Energy-Cap-December-2026.pdf,4db93ff6b40fbd00696c3f712b5ecba1cce00f8945b0bc6cd1a7ffd956d4fbd3,424324,11,0,0,none
+2026-12,IKEDC,IE-Monthly-Energy-Cap-December-2026.pdf,a2ff636ae94d7b3b3f35b7d788a01b0446710fc98bd4a45be87fffba86e71a02,173237,2,0,0,none
+2026-12,JEDC,JED-Monthly-Energy-Cap-December-2026.pdf,09c72c6264daeea60b5d56fe7025649b5b3eae60afe2a3a85eafa79925189440,203657,3,0,0,none
+2026-12,KAEDC,KAEDC-Monthly-Energy-Cap-December-2026.pdf,a129ed8e27181389f672c7d6649f9bfa795fe63ac128c4425dc46104d4e9a2c8,259790,5,0,0,none
+2026-12,KEDCO,KEDCO-Monthly-Energy-Cap-December-2026.pdf,f620cbbd7a3ff6d5277d3d7163f955d14fd195401860aee46e7d6435f616b98c,234587,4,0,0,none
+2026-12,PHED,PHEDC-Monthly-Energy-Cap-December-2026.pdf,f8c1751822cd4b2054c07f5edb9c80532ef17a351af8c1161bf18cc9f3bb7031,276781,6,25,0,text
+2026-12,YEDC,YEDC-Monthly-Energy-Cap-December-2026.pdf,18ce4a3ba2923b1ec21ee1ab23dbee94b9cfaa536c93a74523833e5a919d6be6,227646,4,0,0,none

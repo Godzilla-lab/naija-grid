@@ -1,19 +1,19 @@
 {
- "months_covered": 46,
+ "months_covered": 47,
  "first_month": "2022-10",
- "latest_month": "2026-11",
- "rows": 150110,
- "pdf_files": 534,
- "distinct_feeders": 6310,
+ "latest_month": "2026-12",
+ "rows": 150143,
+ "pdf_files": 536,
+ "distinct_feeders": 6335,
  "exact_duplicates_dropped": 659,
  "id_link_counts": {
-  "exact": 149599,
+  "exact": 149632,
   "fuzzy_ocr": 500,
   "fuzzy_ocr_conflict": 11
  },
  "state_source_rows": {
   "learned": 100460,
-  "printed": 34456,
+  "printed": 34489,
   "manual": 14255,
   "unknown": 939
  },
@@ -25,26 +25,26 @@
  },
  "naira_caps": {
   "vat_rate": 0.075,
-  "rows_priced": 144138,
-  "rows_with_printed_band": 152182,
+  "rows_priced": 144171,
+  "rows_with_printed_band": 152215,
   "first_priced_month": "2022-12",
   "unpriced_months_nerc": [
    "2022-10",
    "2022-11"
   ],
   "latest_median_max_bill_by_band": {
-   "A": 68126,
-   "B": 15037,
-   "C": 11062,
-   "D": 6828,
-   "E": 6589
+   "A": 89071,
+   "B": 31135,
+   "C": 61631,
+   "D": 19817,
+   "E": 18981
   },
   "latest_median_cap_by_band": {
-   "A": 302.5,
-   "B": 215.0,
-   "C": 193.5,
-   "D": 181.0,
-   "E": 186.0
+   "A": 395.5,
+   "B": 420.0,
+   "C": 1107.0,
+   "D": 543.0,
+   "E": 537.0
   }
  },
  "state_regulators": {
@@ -54,9 +54,10 @@
     "2026-08",
     "2026-09",
     "2026-10",
-    "2026-11"
+    "2026-11",
+    "2026-12"
    ],
-   "rows": 362,
+   "rows": 435,
    "feeders": 73,
    "feeders_latest": 73,
    "linked_latest": 70,
@@ -65,12 +66,12 @@
     "2025-09"
    ],
    "median_change_first_month_pct": -14.1,
-   "median_change_latest_pct": -29.2,
-   "median_cap_latest": 117.0,
+   "median_change_latest_pct": -28.2,
+   "median_cap_latest": 118.0,
    "median_nerc_last_cap": 165.5,
    "band_source_rows": {
-    "carried_from_nerc": 347,
-    "not_published": 15
+    "carried_from_nerc": 417,
+    "not_published": 18
    }
   },
   "LASERC": {
@@ -128,10 +129,11 @@
     "2026-08",
     "2026-09",
     "2026-10",
-    "2026-11"
+    "2026-11",
+    "2026-12"
    ],
    "min_pct": -10.9,
-   "max_pct": 0.0
+   "max_pct": 2.8
   }
  },
  "months_with_data": [
@@ -180,38 +182,14 @@
   "2026-08",
   "2026-09",
   "2026-10",
-  "2026-11"
+  "2026-11",
+  "2026-12"
  ],
  "transferred_but_still_published": [
   {
    "state": "AKWA IBOM",
    "regulator_acronym": "AKSERC",
    "transfer_deadline": "2027-02-17"
-  },
-  {
-   "state": "EDO",
-   "regulator_acronym": "ESERC",
-   "transfer_deadline": "2025-02-20"
-  },
-  {
-   "state": "GOMBE",
-   "regulator_acronym": "GOSERC",
-   "transfer_deadline": "2026-07-06"
-  },
-  {
-   "state": "NASARAWA",
-   "regulator_acronym": "NASERC",
-   "transfer_deadline": "2026-02-03"
-  },
-  {
-   "state": "OGUN",
-   "regulator_acronym": "OGERC",
-   "transfer_deadline": "2025-06-23"
-  },
-  {
-   "state": "OYO",
-   "regulator_acronym": "OSERC",
-   "transfer_deadline": "2025-02-05"
   }
  ],
  "transferred_and_dropped": [
@@ -234,6 +212,12 @@
    "last_month": "2026-04"
   },
   {
+   "state": "EDO",
+   "regulator_acronym": "ESERC",
+   "transfer_deadline": "2025-02-20",
+   "last_month": "2026-11"
+  },
+  {
    "state": "EKITI",
    "regulator_acronym": "EERB",
    "transfer_deadline": "2024-10-22",
@@ -244,6 +228,12 @@
    "regulator_acronym": "EERC",
    "transfer_deadline": "2024-10-22",
    "last_month": "2025-09"
+  },
+  {
+   "state": "GOMBE",
+   "regulator_acronym": "GOSERC",
+   "transfer_deadline": "2026-07-06",
+   "last_month": "2026-11"
   },
   {
    "state": "IMO",
@@ -264,16 +254,34 @@
    "last_month": "2026-02"
   },
   {
+   "state": "NASARAWA",
+   "regulator_acronym": "NASERC",
+   "transfer_deadline": "2026-02-03",
+   "last_month": "2026-11"
+  },
+  {
    "state": "NIGER",
    "regulator_acronym": "NSERC",
    "transfer_deadline": "2025-07-09",
    "last_month": "2025-09"
   },
   {
+   "state": "OGUN",
+   "regulator_acronym": "OGERC",
+   "transfer_deadline": "2025-06-23",
+   "last_month": "2026-11"
+  },
+  {
    "state": "ONDO",
    "regulator_acronym": "OSERB",
    "transfer_deadline": "2024-10-23",
    "last_month": "2025-09"
+  },
+  {
+   "state": "OYO",
+   "regulator_acronym": "OSERC",
+   "transfer_deadline": "2025-02-05",
+   "last_month": "2026-11"
   },
   {
    "state": "PLATEAU",
@@ -337,39 +345,127 @@
    "state": "BAYELSA",
    "last_month": "2026-04",
    "discos": "PHED"
+  },
+  {
+   "state": "ADAMAWA",
+   "last_month": "2026-11",
+   "discos": "YEDC"
+  },
+  {
+   "state": "BAUCHI",
+   "last_month": "2026-11",
+   "discos": "JEDC"
+  },
+  {
+   "state": "BENUE",
+   "last_month": "2026-11",
+   "discos": "JEDC"
+  },
+  {
+   "state": "BORNO",
+   "last_month": "2026-11",
+   "discos": "YEDC"
+  },
+  {
+   "state": "DELTA",
+   "last_month": "2026-11",
+   "discos": "BEDC"
+  },
+  {
+   "state": "EBONYI",
+   "last_month": "2026-11",
+   "discos": "EEDC"
+  },
+  {
+   "state": "EDO",
+   "last_month": "2026-11",
+   "discos": "BEDC"
+  },
+  {
+   "state": "GOMBE",
+   "last_month": "2026-11",
+   "discos": "JEDC"
+  },
+  {
+   "state": "JIGAWA",
+   "last_month": "2026-11",
+   "discos": "KEDCO"
+  },
+  {
+   "state": "KADUNA",
+   "last_month": "2026-11",
+   "discos": "KAEDC"
+  },
+  {
+   "state": "KANO",
+   "last_month": "2026-11",
+   "discos": "KEDCO"
+  },
+  {
+   "state": "KATSINA",
+   "last_month": "2026-11",
+   "discos": "KEDCO"
+  },
+  {
+   "state": "KEBBI",
+   "last_month": "2026-11",
+   "discos": "KAEDC"
+  },
+  {
+   "state": "KWARA",
+   "last_month": "2026-11",
+   "discos": "IBEDC"
+  },
+  {
+   "state": "NASARAWA",
+   "last_month": "2026-11",
+   "discos": "AEDC"
+  },
+  {
+   "state": "OGUN",
+   "last_month": "2026-11",
+   "discos": "EKEDC,IBEDC,IKEDC"
+  },
+  {
+   "state": "OSUN",
+   "last_month": "2026-11",
+   "discos": "IBEDC"
+  },
+  {
+   "state": "OYO",
+   "last_month": "2026-11",
+   "discos": "IBEDC"
+  },
+  {
+   "state": "SOKOTO",
+   "last_month": "2026-11",
+   "discos": "KAEDC"
+  },
+  {
+   "state": "TARABA",
+   "last_month": "2026-11",
+   "discos": "YEDC"
+  },
+  {
+   "state": "YOBE",
+   "last_month": "2026-11",
+   "discos": "YEDC"
+  },
+  {
+   "state": "ZAMFARA",
+   "last_month": "2026-11",
+   "discos": "KAEDC"
   }
  ],
  "states_remaining": [
-  "ADAMAWA",
   "AKWA IBOM",
-  "BAUCHI",
-  "BENUE",
-  "BORNO",
   "CROSS RIVER",
-  "DELTA",
-  "EBONYI",
-  "EDO",
   "FCT",
-  "GOMBE",
-  "JIGAWA",
-  "KADUNA",
-  "KANO",
-  "KATSINA",
-  "KEBBI",
-  "KWARA",
-  "NASARAWA",
-  "OGUN",
-  "OSUN",
-  "OYO",
-  "RIVERS",
-  "SOKOTO",
-  "TARABA",
-  "YOBE",
-  "ZAMFARA"
+  "RIVERS"
  ],
- "transitions_total": 1974,
- "upgrades": 1250,
- "downgrades": 724,
+ "transitions_total": 1979,
+ "upgrades": 1252,
+ "downgrades": 727,
  "top_transition_months": {
   "2024-07": 755,
   "2023-02": 192,
@@ -378,236 +474,98 @@
   "2024-10": 100
  },
  "into_A": 584,
- "out_of_A": 495,
- "latest_feeders": 2295,
+ "out_of_A": 498,
+ "latest_feeders": 33,
  "latest_band_counts": {
-  "A": 644,
-  "B": 465,
-  "C": 472,
-  "D": 457,
-  "E": 257
+  "A": 14,
+  "B": 14,
+  "C": 1,
+  "D": 1,
+  "E": 3
  },
  "latest_discos": [
   {
-   "disco_name": "Abuja",
-   "feeders": 635.0,
-   "share_A_pct": 51.5,
-   "share_E_pct": 0.0,
-   "median_cap_kwh": 264.0
-  },
-  {
-   "disco_name": "Enugu",
-   "feeders": 17.0,
-   "share_A_pct": 41.2,
-   "share_E_pct": 0.0,
-   "median_cap_kwh": 132.0
-  },
-  {
    "disco_name": "Port Harcourt",
-   "feeders": 236.0,
-   "share_A_pct": 31.4,
-   "share_E_pct": 7.2,
-   "median_cap_kwh": 408.0
-  },
-  {
-   "disco_name": "Kaduna",
-   "feeders": 199.0,
-   "share_A_pct": 29.1,
-   "share_E_pct": 30.2,
-   "median_cap_kwh": 116.0
-  },
-  {
-   "disco_name": "Jos",
-   "feeders": 98.0,
-   "share_A_pct": 28.6,
-   "share_E_pct": 6.1,
-   "median_cap_kwh": 128.0
-  },
-  {
-   "disco_name": "Eko",
-   "feeders": 17.0,
-   "share_A_pct": 17.6,
+   "feeders": 25.0,
+   "share_A_pct": 48.0,
    "share_E_pct": 0.0,
-   "median_cap_kwh": 289.0
+   "median_cap_kwh": 414.0
   },
   {
-   "disco_name": "Ikeja",
-   "feeders": 34.0,
-   "share_A_pct": 17.6,
-   "share_E_pct": 0.0,
-   "median_cap_kwh": 368.5
-  },
-  {
-   "disco_name": "Yola",
-   "feeders": 149.0,
-   "share_A_pct": 17.4,
-   "share_E_pct": 0.0,
-   "median_cap_kwh": 143.0
-  },
-  {
-   "disco_name": "Ibadan",
-   "feeders": 509.0,
-   "share_A_pct": 16.1,
-   "share_E_pct": 21.8,
-   "median_cap_kwh": 203.0
-  },
-  {
-   "disco_name": "Kano",
-   "feeders": 158.0,
-   "share_A_pct": 10.1,
-   "share_E_pct": 4.4,
-   "median_cap_kwh": 177.0
-  },
-  {
-   "disco_name": "Benin",
-   "feeders": 243.0,
-   "share_A_pct": 7.0,
-   "share_E_pct": 23.0,
-   "median_cap_kwh": 309.0
+   "disco_name": "Abuja",
+   "feeders": 8.0,
+   "share_A_pct": 25.0,
+   "share_E_pct": 37.5,
+   "median_cap_kwh": 540.0
   }
  ],
  "latest_states_top": [
   {
-   "state": "FCT",
-   "feeders": 601.0,
-   "share_A_pct": 53.2
-  },
-  {
-   "state": "EBONYI",
-   "feeders": 17.0,
-   "share_A_pct": 41.2
-  },
-  {
-   "state": "GOMBE",
-   "feeders": 22.0,
-   "share_A_pct": 36.4
-  },
-  {
-   "state": "KADUNA",
-   "feeders": 99.0,
-   "share_A_pct": 34.3
-  },
-  {
-   "state": "AKWA IBOM",
-   "feeders": 56.0,
-   "share_A_pct": 33.9
-  },
-  {
-   "state": "ZAMFARA",
-   "feeders": 25.0,
-   "share_A_pct": 32.0
+   "state": "CROSS RIVER",
+   "feeders": 5.0,
+   "share_A_pct": 60.0
   },
   {
    "state": "RIVERS",
-   "feeders": 150.0,
-   "share_A_pct": 30.7
+   "feeders": 13.0,
+   "share_A_pct": 46.2
   },
   {
-   "state": "CROSS RIVER",
-   "feeders": 30.0,
-   "share_A_pct": 30.0
+   "state": "AKWA IBOM",
+   "feeders": 7.0,
+   "share_A_pct": 42.9
   },
   {
-   "state": "ADAMAWA",
-   "feeders": 51.0,
-   "share_A_pct": 27.5
-  },
-  {
-   "state": "BENUE",
-   "feeders": 40.0,
-   "share_A_pct": 27.5
+   "state": "FCT",
+   "feeders": 8.0,
+   "share_A_pct": 25.0
   }
  ],
  "latest_states_bottom": [
   {
-   "state": "OGUN",
-   "feeders": 198.0,
-   "share_A_pct": 17.2
-  },
-  {
-   "state": "BORNO",
-   "feeders": 33.0,
-   "share_A_pct": 15.2
-  },
-  {
-   "state": "KANO",
-   "feeders": 95.0,
-   "share_A_pct": 14.7
-  },
-  {
-   "state": "TARABA",
-   "feeders": 32.0,
-   "share_A_pct": 12.5
-  },
-  {
-   "state": "DELTA",
-   "feeders": 129.0,
-   "share_A_pct": 9.3
-  },
-  {
-   "state": "YOBE",
-   "feeders": 33.0,
-   "share_A_pct": 9.1
-  },
-  {
-   "state": "JIGAWA",
-   "feeders": 22.0,
-   "share_A_pct": 9.1
-  },
-  {
-   "state": "KWARA",
-   "feeders": 131.0,
-   "share_A_pct": 6.9
-  },
-  {
-   "state": "EDO",
-   "feeders": 114.0,
-   "share_A_pct": 4.4
-  },
-  {
-   "state": "KATSINA",
-   "feeders": 41.0,
-   "share_A_pct": 0.0
+   "state": "RIVERS",
+   "feeders": 13.0,
+   "share_A_pct": 46.2
   }
  ],
  "latest_cap_by_band": {
   "A": {
-   "count": 644.0,
-   "10%": 118.0,
-   "50%": 302.0,
-   "90%": 788.0,
-   "max": 1922.0
+   "count": 14.0,
+   "10%": 241.0,
+   "50%": 396.0,
+   "90%": 596.0,
+   "max": 639.0
   },
   "B": {
-   "count": 465.0,
-   "10%": 112.0,
-   "50%": 215.0,
-   "90%": 583.0,
-   "max": 1503.0
+   "count": 14.0,
+   "10%": 324.0,
+   "50%": 420.0,
+   "90%": 725.0,
+   "max": 865.0
   },
   "C": {
-   "count": 472.0,
-   "10%": 102.0,
-   "50%": 194.0,
-   "90%": 440.0,
-   "max": 1091.0
+   "count": 1.0,
+   "10%": 1107.0,
+   "50%": 1107.0,
+   "90%": 1107.0,
+   "max": 1107.0
   },
   "D": {
-   "count": 457.0,
-   "10%": 97.0,
-   "50%": 181.0,
-   "90%": 404.0,
-   "max": 935.0
+   "count": 1.0,
+   "10%": 543.0,
+   "50%": 543.0,
+   "90%": 543.0,
+   "max": 543.0
   },
   "E": {
-   "count": 257.0,
-   "10%": 88.0,
-   "50%": 186.0,
-   "90%": 315.0,
-   "max": 818.0
+   "count": 3.0,
+   "10%": 347.0,
+   "50%": 537.0,
+   "90%": 581.0,
+   "max": 592.0
   }
  },
- "anomaly_low_band_high_cap": 101,
+ "anomaly_low_band_high_cap": 4,
  "discos_by_downgrades": [
   {
    "disco_name": "Kaduna",
@@ -640,16 +598,16 @@
    "net_upgrades": 53
   },
   {
+   "disco_name": "Port Harcourt",
+   "downgrade": 37,
+   "upgrade": 69,
+   "net_upgrades": 32
+  },
+  {
    "disco_name": "Jos",
    "downgrade": 36,
    "upgrade": 49,
    "net_upgrades": 13
-  },
-  {
-   "disco_name": "Port Harcourt",
-   "downgrade": 34,
-   "upgrade": 67,
-   "net_upgrades": 33
   },
   {
    "disco_name": "Ikeja",
@@ -684,44 +642,22 @@
  ],
  "like_for_like": {
   "states": [
-   "ADAMAWA",
    "AKWA IBOM",
-   "BAUCHI",
-   "BENUE",
-   "BORNO",
    "CROSS RIVER",
-   "DELTA",
-   "EBONYI",
-   "EDO",
    "FCT",
-   "GOMBE",
-   "JIGAWA",
-   "KADUNA",
-   "KANO",
-   "KATSINA",
-   "KEBBI",
-   "KWARA",
-   "NASARAWA",
-   "OGUN",
-   "OSUN",
-   "OYO",
-   "RIVERS",
-   "SOKOTO",
-   "TARABA",
-   "YOBE",
-   "ZAMFARA"
+   "RIVERS"
   ],
   "first": {
    "order_month": "2022-10",
-   "feeders": 1901.0,
-   "share_A_pct": 25.9,
-   "median_cap_kwh": 158.0
+   "feeders": 516.0,
+   "share_A_pct": 57.4,
+   "median_cap_kwh": 185.5
   },
   "latest": {
    "order_month": "2026-11",
-   "feeders": 2295.0,
-   "share_A_pct": 28.1,
-   "median_cap_kwh": 213.0
+   "feeders": 837.0,
+   "share_A_pct": 47.1,
+   "median_cap_kwh": 354.0
   }
  }
 }
