@@ -2,7 +2,7 @@
 
 Open data on Nigeria's electricity distribution grid: every feeder's service band and its legal monthly billing cap for unmetered customers, from every NERC Monthly Energy Cap order published online, October 2022 to October 2026, with analysis.
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.23675284.svg)](https://doi.org/10.5281/zenodo.23675284) ![code: MIT](https://img.shields.io/badge/code-MIT-blue) ![data: CC BY 4.0](https://img.shields.io/badge/data-CC%20BY%204.0-green) ![months: 45](https://img.shields.io/badge/months-45-informational) ![feeders: 6,309](https://img.shields.io/badge/feeders-6%2C309-informational) [![refresh](https://github.com/Godzilla-lab/naija-grid/actions/workflows/refresh.yml/badge.svg)](https://github.com/Godzilla-lab/naija-grid/actions/workflows/refresh.yml)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.23675284.svg)](https://doi.org/10.5281/zenodo.23675284) ![code: MIT](https://img.shields.io/badge/code-MIT-blue) ![data: CC BY 4.0](https://img.shields.io/badge/data-CC%20BY%204.0-green) ![months: 45](https://img.shields.io/badge/months-45-informational) ![feeders: 6,309](https://img.shields.io/badge/feeders-6%2C309-informational) [![refresh](https://github.com/Godzilla-lab/naija-grid/actions/workflows/refresh.yml/badge.svg)](https://github.com/Godzilla-lab/naija-grid/actions/workflows/refresh.yml) [![On GitHub's Eye View](https://img.shields.io/badge/on-GitHub's_Eye_View-39d0ff)](https://johnnythetank.github.io/githubs-eye-view/#layers=nigeria-power-bands)
 
 ## What this is
 
